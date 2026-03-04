@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dream Cars</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Dream Cars</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#cars">Cars</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Find Your Perfect Ride</h2>
+        <button onclick="showAlert()">Explore Now</button>
+    </section>
+
+    <section id="cars" class="car-container">
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" alt="Car">
+            <h3>Sport Edition</h3>
+            <p>Top speed: 320 km/h</p>
+            <button onclick="bookCar('Sport Edition')">Book Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8" alt="Car">
+            <h3>Luxury Sedan</h3>
+            <p>Premium comfort and style</p>
+            <button onclick="bookCar('Luxury Sedan')">Book Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" alt="Car">
+            <h3>Electric Future</h3>
+            <p>100% Electric Power</p>
+            <button onclick="bookCar('Electric Future')">Book Now</button>
+        </div>
+
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button onclick="sendMessage()">Send Message</button>
+    </section>
+
+    <footer>
+        <p>© 2026 Dream Cars | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
